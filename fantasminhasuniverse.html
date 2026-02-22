@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@700&display=swap" rel="stylesheet">
+    <title>Fantasminhas - Em Desenvolvimento</title>
+    <style>
+        body {
+            background-color: #000;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            font-family: 'Roboto', sans-serif;
+            color: white;
+        }
+
+        .gradient-text {
+            font-size: 3rem;
+            font-weight: 700;
+            /* Configuração do Gradiente */
+            background: linear-gradient(to bottom, #ffb347, #00ced1); 
+            -webkit-background-clip: text; /* Faz o fundo ficar só no texto */
+            -webkit-text-fill-color: transparent; /* Deixa o texto transparente para o fundo aparecer */
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .contador {
+            font-size: 1.2rem;
+            color: #888;
+            margin-top: 50px;
+            padding: 10px 20px;
+            border: 1px solid #333;
+            border-radius: 50px;
+        }
+
+        /* Animação simples para o texto não ficar parado */
+        .loading-dots:after {
+            content: '.';
+            animation: dots 1.5s steps(5, end) infinite;
+        }
+
+        @keyframes dots {
+            0%, 20% { content: '.'; }
+            40% { content: '..'; }
+            60% { content: '...'; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="gradient-text">
+        Em desenvolvimento, aguarde<span class="loading-dots"></span>
+    </div>
+
+    <div class="contador">
+        Visitas: 
+        <img src="https://hitwebcounter.com/counter/counter.php?page=FantasminhasSite&style=0006&nbdigits=5&type=page&initCount=0" title="Free Counter" Alt="web counter"   border="0" style="vertical-align: middle;">
+    </div>
+
+</body>
+</html>
